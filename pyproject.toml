@@ -1,0 +1,8 @@
+[project]
+name = "ssnp-unicode-extractor"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "pillow>=12.2.0",
+    "pymupdf>=1.27.2.3",
+]
